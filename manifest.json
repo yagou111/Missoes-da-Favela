@@ -1,7 +1,7 @@
 {
   "name": "Missões da Favela",
-  "short_name": "Missões",
-  "start_url": "/Missoes-da-Favela/",
+  "short_name": "Favela Carioca",
+  "start_url": "/",
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#0d1526",
