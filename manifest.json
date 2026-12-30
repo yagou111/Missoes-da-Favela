@@ -1,1 +1,16 @@
-
+{
+  "name": "Missões da Favela",
+  "short_name": "Missões",
+  "start_url": "/Missoes-da-Favela/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d1526",
+  "theme_color": "#0d1526",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
