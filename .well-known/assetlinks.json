@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.missoes_da_favela.twa",
+        "sha256_cert_fingerprints": ["33:F9:11:80:0B:BC:E7:E1:0C:6E:58:E6:9D:B7:21:46:36:FB:AA:B8:0D:0F:2C:49:D1:56:BE:A4:D5:47:A2:F1"]
+      }
+    }]
